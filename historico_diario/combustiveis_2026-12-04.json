@@ -1,12 +1,12 @@
 {
-  "data_atualizacao": "04/12/2026 08:29",
+  "data_atualizacao": "04/12/2026 14:56",
   "ano_referencia": 2026,
   "fonte_principal": "ANP (LPC) / Refinaria de Mataripe (Acelen) / Monitoramento Web",
   "resumo_mercado_ba": {
     "media_estado_gasolina": 6.64,
     "media_estado_etanol": 4.61,
     "media_estado_diesel_s10": 7.59,
-    "ultimo_movimento_refinaria": "Acelen reduziu o preço do diesel S-10 em 6,3% na Refinaria de Mataripe em 03/12/2026.",
+    "ultimo_movimento_refinaria": "Acelen reduziu o preço do diesel S-10 em 6,3% na Refinaria de Mataripe em 03/12/2026, enquanto o gás de cozinha sofreu reajuste de alta de 16,29%.",
     "melhor_polo_diesel_s10": "Camaçari",
     "melhor_polo_gasolina": "Camaçari"
   },
@@ -26,7 +26,7 @@
       "relacao_etanol_gasolina_pct": 69.6,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.05,
-      "classificacao_custo_abastecimento": "Na Média",
+      "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
       "variacao_semanal_pct": -0.4
     },
     {
@@ -36,14 +36,14 @@
       "eixo_rodoviario": "BA-093 / BA-099",
       "latitude": -12.6996,
       "longitude": -38.3263,
-      "gasolina_comum": 6.51,
-      "gasolina_aditivada": 6.68,
-      "etanol": 4.52,
-      "diesel_s10": 7.48,
-      "diesel_s500": 7.36,
-      "relacao_etanol_gasolina_pct": 69.4,
+      "gasolina_comum": 6.55,
+      "gasolina_aditivada": 6.72,
+      "etanol": 4.55,
+      "diesel_s10": 7.5,
+      "diesel_s500": 7.38,
+      "relacao_etanol_gasolina_pct": 69.5,
       "combustivel_leve_vantajoso": "Etanol",
-      "spread_diesel_vs_media_ba": -0.11,
+      "spread_diesel_vs_media_ba": -0.09,
       "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
       "variacao_semanal_pct": -0.6
     },
@@ -57,12 +57,12 @@
       "gasolina_comum": 6.59,
       "gasolina_aditivada": 6.76,
       "etanol": 4.59,
-      "diesel_s10": 7.55,
-      "diesel_s500": 7.43,
-      "relacao_etanol_gasolina_pct": 69.6,
+      "diesel_s10": 7.54,
+      "diesel_s500": 7.42,
+      "relacao_etanol_gasolina_pct": 69.7,
       "combustivel_leve_vantajoso": "Etanol",
-      "spread_diesel_vs_media_ba": -0.04,
-      "classificacao_custo_abastecimento": "Na Média",
+      "spread_diesel_vs_media_ba": -0.05,
+      "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
       "variacao_semanal_pct": -0.3
     },
     {
@@ -347,11 +347,11 @@
       "etanol": 4.59,
       "diesel_s10": 7.54,
       "diesel_s500": 7.42,
-      "relacao_etanol_gasolina_pct": 69.6,
+      "relacao_etanol_gasolina_pct": 69.7,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.05,
-      "classificacao_custo_abastecimento": "Na Média",
-      "variacao_semanal_pct": -0.3
+      "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
+      "variacao_semanal_pct": -0.4
     },
     {
       "cidade": "Santo Antônio de Jesus",
@@ -369,7 +369,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.08,
       "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
-      "variacao_semanal_pct": -0.4
+      "variacao_semanal_pct": -0.5
     },
     {
       "cidade": "Valença",
@@ -404,7 +404,7 @@
       "relacao_etanol_gasolina_pct": 70.1,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.05,
-      "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
+      "classificacao_custo_abastecimento": "Na Média",
       "variacao_semanal_pct": -0.2
     },
     {
