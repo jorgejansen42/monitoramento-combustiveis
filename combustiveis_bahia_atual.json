@@ -1,12 +1,12 @@
 {
-  "data_atualizacao": "10/12/2026 15:25",
+  "data_atualizacao": "11/12/2026 08:58",
   "ano_referencia": 2026,
   "fonte_principal": "ANP (LPC) / Refinaria de Mataripe (Acelen) / Monitoramento Web",
   "resumo_mercado_ba": {
     "media_estado_gasolina": 6.64,
     "media_estado_etanol": 4.61,
     "media_estado_diesel_s10": 7.59,
-    "ultimo_movimento_refinaria": "Ajuste de margem operacional pela Acelen visando estabilização após volatilidade de início de dezembro.",
+    "ultimo_movimento_refinaria": "Ajuste de margem operacional pela Acelen visando competitividade regional frente à queda de preços no interior.",
     "melhor_polo_diesel_s10": "Feira de Santana",
     "melhor_polo_gasolina": "Feira de Santana"
   },
@@ -26,7 +26,7 @@
       "relacao_etanol_gasolina_pct": 69.6,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.06,
-      "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
+      "classificacao_custo_abastecimento": "Na Média",
       "variacao_semanal_pct": -0.4
     },
     {
@@ -62,7 +62,7 @@
       "relacao_etanol_gasolina_pct": 69.7,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.05,
-      "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
+      "classificacao_custo_abastecimento": "Na Média",
       "variacao_semanal_pct": -0.3
     },
     {
@@ -243,7 +243,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.15,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.3
+      "variacao_semanal_pct": 0.2
     },
     {
       "cidade": "Luís Eduardo Magalhães",
@@ -261,7 +261,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.14,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.3
+      "variacao_semanal_pct": 0.2
     },
     {
       "cidade": "Bom Jesus da Lapa",
@@ -279,7 +279,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.12,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.2
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Guanambi",
@@ -296,7 +296,7 @@
       "relacao_etanol_gasolina_pct": 69.7,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.06,
-      "classificacao_custo_abastecimento": "Na Média",
+      "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
       "variacao_semanal_pct": -0.1
     },
     {
@@ -350,7 +350,7 @@
       "relacao_etanol_gasolina_pct": 69.2,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.05,
-      "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
+      "classificacao_custo_abastecimento": "Na Média",
       "variacao_semanal_pct": -0.2
     },
     {
@@ -404,7 +404,7 @@
       "relacao_etanol_gasolina_pct": 69.7,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.05,
-      "classificacao_custo_abastecimento": "Na Média",
+      "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
       "variacao_semanal_pct": 0.0
     },
     {
@@ -441,7 +441,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.16,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.4
+      "variacao_semanal_pct": 0.3
     },
     {
       "cidade": "Eunápolis",
@@ -459,7 +459,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.09,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.2
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Teixeira de Freitas",
@@ -477,7 +477,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.13,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.3
+      "variacao_semanal_pct": 0.2
     }
   ]
 }
