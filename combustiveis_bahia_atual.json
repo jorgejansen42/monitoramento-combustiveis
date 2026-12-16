@@ -1,14 +1,14 @@
 {
-  "data_atualizacao": "15/12/2026 15:17",
+  "data_atualizacao": "16/12/2026 08:21",
   "ano_referencia": 2026,
   "fonte_principal": "ANP (LPC) / Refinaria de Mataripe (Acelen) / Monitoramento Web",
   "resumo_mercado_ba": {
     "media_estado_gasolina": 6.64,
     "media_estado_etanol": 4.61,
     "media_estado_diesel_s10": 7.59,
-    "ultimo_movimento_refinaria": "Acelen aplicou reajuste de 3,2% na gasolina, enquanto diesel S10 apresenta tendência de queda no estado.",
+    "ultimo_movimento_refinaria": "Ajuste de margens operacionais com foco em diesel S10, refletindo queda de preços na logística de distribuição regional.",
     "melhor_polo_diesel_s10": "Salvador",
-    "melhor_polo_gasolina": "Feira de Santana"
+    "melhor_polo_gasolina": "Salvador"
   },
   "tabela_precos_municipios": [
     {
@@ -18,16 +18,16 @@
       "eixo_rodoviario": "BR-324 / BA-099",
       "latitude": -12.9714,
       "longitude": -38.5014,
-      "gasolina_comum": 6.62,
-      "gasolina_aditivada": 6.79,
-      "etanol": 4.58,
+      "gasolina_comum": 6.58,
+      "gasolina_aditivada": 6.75,
+      "etanol": 4.55,
       "diesel_s10": 7.08,
       "diesel_s500": 6.95,
-      "relacao_etanol_gasolina_pct": 69.2,
+      "relacao_etanol_gasolina_pct": 69.1,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.51,
       "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
-      "variacao_semanal_pct": -0.6
+      "variacao_semanal_pct": -1.2
     },
     {
       "cidade": "Camaçari",
@@ -36,9 +36,9 @@
       "eixo_rodoviario": "BA-093 / BA-099",
       "latitude": -12.6996,
       "longitude": -38.3263,
-      "gasolina_comum": 6.59,
-      "gasolina_aditivada": 6.76,
-      "etanol": 4.55,
+      "gasolina_comum": 6.55,
+      "gasolina_aditivada": 6.72,
+      "etanol": 4.52,
       "diesel_s10": 7.5,
       "diesel_s500": 7.38,
       "relacao_etanol_gasolina_pct": 69.0,
@@ -54,16 +54,16 @@
       "eixo_rodoviario": "BA-099",
       "latitude": -12.8978,
       "longitude": -38.3219,
-      "gasolina_comum": 6.63,
-      "gasolina_aditivada": 6.8,
-      "etanol": 4.6,
+      "gasolina_comum": 6.59,
+      "gasolina_aditivada": 6.76,
+      "etanol": 4.56,
       "diesel_s10": 7.54,
       "diesel_s500": 7.42,
-      "relacao_etanol_gasolina_pct": 69.4,
+      "relacao_etanol_gasolina_pct": 69.2,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.05,
-      "classificacao_custo_abastecimento": "Na Média",
-      "variacao_semanal_pct": -0.2
+      "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
+      "variacao_semanal_pct": -0.3
     },
     {
       "cidade": "Feira de Santana",
@@ -81,7 +81,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.14,
       "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
-      "variacao_semanal_pct": -0.3
+      "variacao_semanal_pct": -0.2
     },
     {
       "cidade": "Alagoinhas",
@@ -99,7 +99,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.16,
       "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
-      "variacao_semanal_pct": -0.2
+      "variacao_semanal_pct": -0.1
     },
     {
       "cidade": "Serrinha",
@@ -117,7 +117,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.04,
       "classificacao_custo_abastecimento": "Na Média",
-      "variacao_semanal_pct": 0.1
+      "variacao_semanal_pct": 0.0
     },
     {
       "cidade": "Paulo Afonso",
@@ -135,7 +135,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.08,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.3
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Juazeiro",
@@ -153,7 +153,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.11,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.4
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Senhor do Bonfim",
@@ -171,7 +171,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.03,
       "classificacao_custo_abastecimento": "Na Média",
-      "variacao_semanal_pct": 0.2
+      "variacao_semanal_pct": 0.0
     },
     {
       "cidade": "Jacobina",
@@ -189,7 +189,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.02,
       "classificacao_custo_abastecimento": "Na Média",
-      "variacao_semanal_pct": 0.2
+      "variacao_semanal_pct": 0.0
     },
     {
       "cidade": "Irecê",
@@ -207,7 +207,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.09,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.3
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Seabra",
@@ -225,7 +225,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.07,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.3
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Barreiras",
@@ -241,9 +241,9 @@
       "diesel_s500": 7.25,
       "relacao_etanol_gasolina_pct": 70.1,
       "combustivel_leve_vantajoso": "Etanol",
-      "spread_diesel_vs_media_ba": -0.22,
+      "spread_diesel_vs_media_ba": 0.15,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": -5.6
+      "variacao_semanal_pct": 0.0
     },
     {
       "cidade": "Luís Eduardo Magalhães",
@@ -261,7 +261,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.14,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.4
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Bom Jesus da Lapa",
@@ -279,7 +279,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.12,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.3
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Guanambi",
@@ -297,7 +297,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.06,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.2
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Brumado",
@@ -315,7 +315,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.04,
       "classificacao_custo_abastecimento": "Na Média",
-      "variacao_semanal_pct": 0.1
+      "variacao_semanal_pct": 0.0
     },
     {
       "cidade": "Vitória da Conquista",
@@ -324,16 +324,16 @@
       "eixo_rodoviario": "BR-116 / BA-262",
       "latitude": -14.8619,
       "longitude": -40.8442,
-      "gasolina_comum": 6.82,
-      "gasolina_aditivada": 6.99,
-      "etanol": 4.79,
+      "gasolina_comum": 6.62,
+      "gasolina_aditivada": 6.79,
+      "etanol": 4.59,
       "diesel_s10": 7.57,
       "diesel_s500": 7.45,
-      "relacao_etanol_gasolina_pct": 70.2,
+      "relacao_etanol_gasolina_pct": 69.3,
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.02,
-      "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.5
+      "classificacao_custo_abastecimento": "Na Média",
+      "variacao_semanal_pct": -0.1
     },
     {
       "cidade": "Jequié",
@@ -351,7 +351,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.05,
       "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
-      "variacao_semanal_pct": -0.1
+      "variacao_semanal_pct": -0.2
     },
     {
       "cidade": "Santo Antônio de Jesus",
@@ -369,7 +369,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": -0.08,
       "classificacao_custo_abastecimento": "Econômico (Abastecer Aqui)",
-      "variacao_semanal_pct": -0.2
+      "variacao_semanal_pct": -0.3
     },
     {
       "cidade": "Valença",
@@ -387,7 +387,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.01,
       "classificacao_custo_abastecimento": "Na Média",
-      "variacao_semanal_pct": 0.1
+      "variacao_semanal_pct": 0.0
     },
     {
       "cidade": "Ilhéus",
@@ -405,7 +405,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.05,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.2
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Itabuna",
@@ -423,7 +423,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.03,
       "classificacao_custo_abastecimento": "Na Média",
-      "variacao_semanal_pct": 0.1
+      "variacao_semanal_pct": 0.0
     },
     {
       "cidade": "Porto Seguro",
@@ -441,7 +441,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.16,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.4
+      "variacao_semanal_pct": 0.2
     },
     {
       "cidade": "Eunápolis",
@@ -459,7 +459,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.09,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.3
+      "variacao_semanal_pct": 0.1
     },
     {
       "cidade": "Teixeira de Freitas",
@@ -477,7 +477,7 @@
       "combustivel_leve_vantajoso": "Etanol",
       "spread_diesel_vs_media_ba": 0.13,
       "classificacao_custo_abastecimento": "Caro (Evitar se Possível)",
-      "variacao_semanal_pct": 0.4
+      "variacao_semanal_pct": 0.1
     }
   ]
 }
